@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JK Airlines - Fly with Excellence</title>
+    <meta name="description"
+        content="Experience premium travel with JK Airlines. Book your flights to top destinations with comfort, safety, and style.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-plane-departure"></i> JK Airlines
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-primary">Book Flight</button>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="logo">JK Airlines</span>
+            <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#destinations" class="mobile-nav-link">Destinations</a></li>
+            <li><a href="#services" class="mobile-nav-link">Services</a></li>
+            <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content fade-in-up">
+            <h1 class="hero-title">Soar Beyond Expectations</h1>
+            <p class="hero-subtitle">Experience the pinnacle of comfort and luxury with JK Airlines. Your journey begins
+                here.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-lg">Book Now</button>
+                <button class="btn btn-outline btn-lg">Explore Fleet</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Features / Services -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Why Fly With Us?</h2>
+                <p class="section-subtitle">We redefine air travel with world-class service.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-in-up delay-100">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-couch"></i>
+                    </div>
+                    <h3>Premium Comfort</h3>
+                    <p>Relax in our varied seating options designed for maximum legroom and comfort on long hauls.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-200">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <h3>Gourmet Dining</h3>
+                    <p>Savor exquisite meals prepared by top chefs, catering to all dietary preferences.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-300">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>Safety First</h3>
+                    <p>Your safety is our priority. We adhere to the highest international safety standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="section destinations">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Top Destinations</h2>
+                <p class="section-subtitle">Discover the world's most beautiful places.</p>
+            </div>
+            <div class="destinations-slider-container fade-in-up">
+                <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+            <div class="destinations-slider">
+                <!-- Card 1 -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <!-- Paris -->
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80"
+                            alt="Paris">
+                        <div class="card-badge">Europe</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Paris, France</h3>
+                        <p class="card-desc">The city of lights awaits. Experience romance, art, and culture.</p>
+                        <div class="card-footer">
+                            <span class="price">From $499</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <!-- Tokyo -->
+                        <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=600&q=80"
+                            alt="Tokyo">
+                        <div class="card-badge">Asia</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Tokyo, Japan</h3>
+                        <p class="card-desc">A blend of ultramodern and traditional. Tech, temples, and sushi.</p>
+                        <div class="card-footer">
+                            <span class="price">From $650</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <!-- Cinque Terre -->
+                        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=600&q=80"
+                            alt="Cinque Terre">
+                        <div class="card-badge">Italy</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cinque Terre, Italy</h3>
+                        <p class="card-desc">Colorful coastline villages and rugged landscapes.</p>
+                        <div class="card-footer">
+                            <span class="price">From $520</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <!-- New York -->
+                        <img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=800&q=80"
+                            alt="New York">
+                        <div class="card-badge">USA</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>New York, USA</h3>
+                        <p class="card-desc">The city that never sleeps. Times Square, Central Park, and more.</p>
+                        <div class="card-footer">
+                            <span class="price">From $450</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <!-- Dubai -->
+                        <img src="https://images.unsplash.com/photo-1546412414-e1885259563a?auto=format&fit=crop&w=800&q=80"
+                            alt="Dubai">
+                        <div class="card-badge">UAE</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Dubai, UAE</h3>
+                        <p class="card-desc">Luxury shopping, ultramodern architecture, and lively nightlife.</p>
+                        <div class="card-footer">
+                            <span class="price">From $580</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <!-- London -->
+                        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=600&q=80"
+                            alt="London">
+                        <div class="card-badge">UK</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>London, UK</h3>
+                        <p class="card-desc">Explore history, royalty, and modern culture in the heart of England.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">From $480</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 7 -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <!-- Sydney -->
+                        <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=600&q=80"
+                            alt="Sydney">
+                        <div class="card-badge">Australia</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sydney, Australia</h3>
+                        <p class="card-desc">Iconic opera house, beautiful harbor, and stunning beaches.</p>
+                        <div class="card-footer">
+                            <span class="price">From $890</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 8: Rome -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=600&q=80"
+                            alt="Rome">
+                        <div class="card-badge">Italy</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Rome, Italy</h3>
+                        <p class="card-desc">Walk through history in the Eternal City. Colosseum, Vatican, and pasta.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">From $510</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 9: Barcelona -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?auto=format&fit=crop&w=600&q=80"
+                            alt="Barcelona">
+                        <div class="card-badge">Spain</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Barcelona, Spain</h3>
+                        <p class="card-desc">Architecture by Gaudí, sunny beaches, and vibrant street life.</p>
+                        <div class="card-footer">
+                            <span class="price">From $470</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 10: Amsterdam -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1512470876302-687da745ca80?auto=format&fit=crop&w=600&q=80"
+                            alt="Amsterdam">
+                        <div class="card-badge">Netherlands</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Amsterdam, Netherlands</h3>
+                        <p class="card-desc">Canals, cycling, and artistic heritage in a charming city.</p>
+                        <div class="card-footer">
+                            <span class="price">From $460</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 11: Bangkok -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1563492065599-3520f775eeed?auto=format&fit=crop&w=600&q=80"
+                            alt="Bangkok">
+                        <div class="card-badge">Thailand</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bangkok, Thailand</h3>
+                        <p class="card-desc">Golden temples, bustling markets, and vibrant street life.</p>
+                        <div class="card-footer">
+                            <span class="price">From $590</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 12: Santorini -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=600&q=80"
+                            alt="Santorini">
+                        <div class="card-badge">Greece</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Santorini, Greece</h3>
+                        <p class="card-desc">White-washed buildings, blue domes, and stunning sunsets.</p>
+                        <div class="card-footer">
+                            <span class="price">From $620</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 13: Cairo -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1572252009286-268acec5ca0a?auto=format&fit=crop&w=600&q=80"
+                            alt="Cairo">
+                        <div class="card-badge">Egypt</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cairo, Egypt</h3>
+                        <p class="card-desc">Ancient pyramids, the Sphinx, and the historic Nile river.</p>
+                        <div class="card-footer">
+                            <span class="price">From $540</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 14: Istanbul -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=600&q=80"
+                            alt="Istanbul">
+                        <div class="card-badge">Turkey</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Istanbul, Turkey</h3>
+                        <p class="card-desc">Where East meets West. Mosques, bazaars, and rich history.</p>
+                        <div class="card-footer">
+                            <span class="price">From $495</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 15: Rio de Janeiro -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=600&q=80"
+                            alt="Rio de Janeiro">
+                        <div class="card-badge">Brazil</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Rio de Janeiro, Brazil</h3>
+                        <p class="card-desc">Copacabana beach, Christ the Redeemer, and carnival vibes.</p>
+                        <div class="card-footer">
+                            <span class="price">From $750</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 16: Cape Town -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=600&q=80"
+                            alt="Cape Town">
+                        <div class="card-badge">South Africa</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cape Town, South Africa</h3>
+                        <p class="card-desc">Table Mountain, penguins, and stunning coastal drives.</p>
+                        <div class="card-footer">
+                            <span class="price">From $820</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- New Card 17: Bali -->
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80"
+                            alt="Bali">
+                        <div class="card-badge">Indonesia</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bali, Indonesia</h3>
+                        <p class="card-desc">Tropical paradise, lush rice terraces, and spiritual temples.</p>
+                        <div class="card-footer">
+                            <span class="price">From $680</span>
+                            <button class="btn-text">Book <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80"
+                        alt="JK Airlines Plane">
+                    <div class="experience-badge">
+                        <span class="years">25+</span>
+                        <span class="text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content fade-in-up delay-100">
+                    <h2 class="section-title" style="text-align: left; display: block;">About JK Airlines</h2>
+                    <p class="section-subtitle" style="margin-bottom: 20px; text-align: left;">Connecting Dreams, One
+                        Flight at a Time.</p>
+                    <p>Founded in 2001, JK Airlines has grown from a domestic carrier to a global aviation leader. Our
+                        mission is to provide safe, reliable, and luxurious air travel to passengers around the world.
+                    </p>
+                    <p>We believe in more than just transportation; we believe in the journey. With a state-of-the-art
+                        fleet and an award-winning crew, we ensure every mile you fly is a memory to cherish.</p>
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-check"></i> Global Network covering 150+ destinations</li>
+                        <li><i class="fa-solid fa-check"></i> Award-winning in-flight entertainment</li>
+                        <li><i class="fa-solid fa-check"></i> Sustainable aviation practices</li>
+                    </ul>
+                    <button class="btn btn-primary" style="margin-top: 20px;">Read Our Story</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container cta-container fade-in-up">
+            <h2>Ready to Take Flight?</h2>
+            <p>Join our frequent flyer program and earn miles on every trip.</p>
+            <form class="cta-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-gold">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section id="fleet" class="section fleet">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Our Modern Fleet</h2>
+                <p class="section-subtitle">Experience the latest in aviation technology and comfort.</p>
+            </div>
+            <div class="fleet-grid">
+                <!-- Aircraft 1 -->
+                <div class="fleet-card fade-in-up delay-100">
+                    <div class="fleet-image">
+                        <!-- Boeing 787 -->
+                        <img src="https://images.unsplash.com/photo-1542296332-2e44a996aaad?auto=format&fit=crop&w=800&q=80"
+                            alt="Boeing 787 Dreamliner">
+                        <div class="fleet-badge">Long Haul</div>
+                    </div>
+                    <div class="fleet-content">
+                        <h3>Boeing 787 Dreamliner</h3>
+                        <div class="fleet-specs">
+                            <div class="spec-item">
+                                <i class="fa-solid fa-users"></i>
+                                <span>242 Seats</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fa-solid fa-gauge-high"></i>
+                                <span>950 km/h</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fa-solid fa-route"></i>
+                                <span>14,000 km</span>
+                            </div>
+                        </div>
+                        <p>Designed for long-distance travel with advanced air filtration and larger windows.</p>
+                    </div>
+                </div>
+                <!-- Aircraft 2 -->
+                <div class="fleet-card fade-in-up delay-200">
+                    <div class="fleet-image">
+                        <!-- Airbus A350 -->
+                        <img src="https://images.unsplash.com/photo-1549488346-6aa8c052a7bf?auto=format&fit=crop&w=800&q=80"
+                            alt="Airbus A350">
+                        <div class="fleet-badge">Ultra Comfort</div>
+                    </div>
+                    <div class="fleet-content">
+                        <h3>Airbus A350</h3>
+                        <div class="fleet-specs">
+                            <div class="spec-item">
+                                <i class="fa-solid fa-users"></i>
+                                <span>325 Seats</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fa-solid fa-gauge-high"></i>
+                                <span>945 km/h</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fa-solid fa-route"></i>
+                                <span>15,000 km</span>
+                            </div>
+                        </div>
+                        <p>The quietest cabin in the sky with mood lighting to reduce jet lag.</p>
+                    </div>
+                </div>
+                <!-- Aircraft 3 -->
+                <div class="fleet-card fade-in-up delay-300">
+                    <div class="fleet-image">
+                        <!-- Boeing 737 MAX -->
+                        <img src="https://images.unsplash.com/photo-1559067515-bf7d799b23e2?auto=format&fit=crop&w=800&q=80"
+                            alt="Boeing 737 MAX">
+                        <div class="fleet-badge">Short Haul</div>
+                    </div>
+                    <div class="fleet-content">
+                        <h3>Boeing 737 MAX</h3>
+                        <div class="fleet-specs">
+                            <div class="spec-item">
+                                <i class="fa-solid fa-users"></i>
+                                <span>178 Seats</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fa-solid fa-gauge-high"></i>
+                                <span>830 km/h</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fa-solid fa-route"></i>
+                                <span>6,500 km</span>
+                            </div>
+                        </div>
+                        <p>Perfect for regional flights with enhanced efficiency and comfort.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">We are here to help you 24/7.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-in-up delay-100">
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Our Headquarters</h3>
+                            <p>123 Skyway Blvd, Aviation City<br>New York, NY 10001, USA</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Phone Number</h3>
+                            <p>+1 (800) 123-4567<br>+1 (800) 987-6543</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Email Address</h3>
+                            <p>support@jkairlines.com<br>info@jkairlines.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form fade-in-up delay-200">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">JK Airlines</a>
+                    <p>Connecting the world with premium service and safe travel.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Destinations</a></li>
+                        <li><a href="#">Flight Status</a></li>
+                        <li><a href="#">Check-in</a></li>
+                        <li><a href="#">Baggage Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-phone"></i> +1 (800) 123-4567</li>
+                        <li><i class="fa-solid fa-envelope"></i> support@jkairlines.com</li>
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Skyway Blvd, Aviation City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 JK Airlines. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="booking-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <h2>Book Your Flight</h2>
+                <p>Where would you like to go?</p>
+            </div>
+            <form class="booking-form" id="booking-form">
+                <div class="form-group">
+                    <label for="origin">From</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-plane-departure"></i>
+                        <input type="text" id="origin" placeholder="City or Airport" required
+                            list="destination-options">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="destination">To</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-plane-arrival"></i>
+                        <input type="text" id="destination" placeholder="City or Airport" required
+                            list="destination-options">
+                        <datalist id="destination-options">
+                            <option value="Paris, France">
+                            <option value="Tokyo, Japan">
+                            <option value="Cinque Terre, Italy">
+                            <option value="New York, USA">
+                            <option value="Dubai, UAE">
+                            <option value="London, UK">
+                            <option value="Sydney, Australia">
+                        </datalist>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="depart">Departure</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <input type="date" id="depart" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="return">Return</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <input type="date" id="return">
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="class">Class</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-chair"></i>
+                        <select id="class">
+                            <option value="economy">Economy</option>
+                            <option value="business">Business</option>
+                            <option value="first">First Class</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Search Flights</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- First Time Offer Modal -->
+    <div class="modal-overlay" id="offer-modal">
+        <div class="modal-content offer-content">
+            <button class="close-modal" id="close-offer"><i class="fa-solid fa-xmark"></i></button>
+            <div class="offer-header">
+                <i class="fa-solid fa-gift"></i>
+                <h2>Welcome Aboard!</h2>
+                <p>Get <span class="highlight">20% OFF</span> your first flight.</p>
+            </div>
+            <div class="offer-body">
+                <p>Use coupon code at checkout:</p>
+                <div class="coupon-code">JKFIRST20</div>
+                <p class="offer-note">*Valid for first-time bookings only.</p>
+                <div class="offer-buttons">
+                    <button class="btn btn-primary btn-block" id="claim-offer">Claim Offer</button>
+                    <button class="btn btn-outline btn-block" id="decline-offer"
+                        style="margin-top: 10px; border-color: #ccc; color: #666;">No Thanks</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
